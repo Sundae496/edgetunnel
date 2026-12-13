@@ -5,5 +5,5 @@ compatibility_date = "2025-11-04"
 keep_vars = true
 
 #[[kv_namespaces]]
-#binding = "KV"			#KV绑定名默认不可修改
-#id = ""				#KV数据库id
+binding = "KV"			#KV绑定名默认不可修改
+id = "0eefade23e6c482caf934eac0eeceb21"				#KV数据库id
